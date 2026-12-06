@@ -22,6 +22,7 @@ A curated list of AI-powered tools and platforms for all your image creation, ed
 - [Stable Diffusion](https://stability.ai/) – Open‑source image synthesis from prompts.  
 - [Craiyon](https://www.craiyon.com/) – Free “DALL·E mini” for fun sketches.  
 - [DreamStudio](https://beta.dreamstudio.ai/) – Official Stable Diffusion interface.
+- [Kling AI](https://kling.ai/) – High-fidelity text-to-image synthesis, multi-reference character consistency, and official OAuth 2.1 MCP server (`https://kling.ai/mcp/plugin`).
 
 ## 🖥️ [AI Banner Generator](https://submitaitools.org/category/best-ai-banner-generator-tools)
 - [Canva AI](https://www.canva.com/create/banners/) – Smart banner layouts & suggestions.  
@@ -141,6 +142,7 @@ A curated list of AI-powered tools and platforms for all your image creation, ed
 - [Runway ML](https://runwayml.com/) – Image‑to‑image AI suite.  
 - [Pikazo](https://pikazoapp.com/) – Artistic remix of your images.  
 - [Artbreeder](https://www.artbreeder.com/) – Morph & blend photos.
+- [Kling AI](https://kling.ai/) – Reference-guided image-to-image restyling, reusable Element subject locking, and Agent Skills (`klingai-tech/skills`).
 
 ## 🤳 [AI Selfie & Portrait](https://submitaitools.org/category/best-ai-selfie-portrait-tools)
 - [FaceApp](https://www.faceapp.com/) – AI portrait filters & styles.  
