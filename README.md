@@ -141,6 +141,7 @@ A curated list of AI-powered tools and platforms for all your image creation, ed
 - [Runway ML](https://runwayml.com/) – Image‑to‑image AI suite.  
 - [Pikazo](https://pikazoapp.com/) – Artistic remix of your images.  
 - [Artbreeder](https://www.artbreeder.com/) – Morph & blend photos.
+- [Klarviz](https://klarviz.app/) – Photo-to-redesign AI for rooms, kitchens, and gardens — upload a photo, describe a renovation change, and get a photorealistic preview.
 
 ## 🤳 [AI Selfie & Portrait](https://submitaitools.org/category/best-ai-selfie-portrait-tools)
 - [FaceApp](https://www.faceapp.com/) – AI portrait filters & styles.  
